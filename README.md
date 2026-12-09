@@ -55,6 +55,6 @@ End-to-end file upload service with email verification.
 
 ## Contact
 
-- [LinkedIn](https://www.linkedin.com/in/tanmaya-kumar-swain-54a393240)
+- [LinkedIn](https://www.linkedin.com/in/tanmaya-kumar-swain)
 - [LeetCode](https://leetcode.com/ByteRevenant)
 - [Email](mailto:tanmayaswain321@gmail.com)
