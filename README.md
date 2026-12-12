@@ -21,14 +21,26 @@ projects while preparing for backend developer roles.
 
 ## Projects
 
-### Mini Backend Banking API
+### [OrderTrack](https://github.com/ByteRevenant/order-track)
+**Real-Time Food Delivery and Order Tracking System** (Team project, 2 members)
+
+A backend system for placing food orders and tracking them through each stage of delivery.
+
+- Built REST APIs with **Spring Boot** and **MySQL**
+- Implemented **thread-safe order claiming** using in-memory locking, so only one delivery agent can claim an order
+- Prevented race conditions and double assignment when multiple agents claim the same order at once
+
+**Tech stack:** `Java` `Spring Boot` `MySQL` `Maven` `Postman` `Git`
+
+### [Mini Backend Banking API](https://github.com/ByteRevenant/banking-transaction-api)
+
 Backend service for core banking operations.
 - Account management and fund transfer APIs
 - JWT-based authentication
 - Transaction handling with data consistency checks
 - Built with Spring Boot and MySQL
 
-### File Upload System
+### [File Upload System](https://github.com/ByteRevenant/file-upload-system)
 End-to-end file upload service with email verification.
 - Built with Spring Boot, JDBC/JdbcTemplate (no ORM), and MySQL
 - Email verification and token-based flows via the Java Mail API
