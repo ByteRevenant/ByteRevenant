@@ -59,7 +59,7 @@ End-to-end file upload service with email verification.
 
 | Category | Technologies |
 |---|---|
-| Backend | Java 21, Spring Boot, Spring Security, Hibernate / Spring Data JPA |
+| Backend | Java 17, Spring Boot, Spring Security, Hibernate / Spring Data JPA |
 | Database | MySQL |
 | Tools | Git, Maven, IntelliJ IDEA, REST APIs |
 
